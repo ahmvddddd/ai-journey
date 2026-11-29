@@ -2,17 +2,17 @@
 
 ## Current Status
 
-* **Current Day:** Day 97 completed; Day 98 ready
+* **Current Day:** Day 99 completed; Day 100 read
 * **Current Phase:** Phase 02 — Deep Learning
 * **Overall Status:** On Track
-* **Primary Focus:** Controlled CNN Improvements (`BatchNorm2d`, `AdaptiveAvgPool2d`), Training-Only Augmentation & LR Scheduling
+* **Primary Focus:** AI Product Image Classifier Capstone — Dataset Pipeline, Preprocessing & Transfer Learning
 * **Weekly Target:** 17 focused hours
 * **Current Repository:** `ai-journey`
 
 ## Current Priorities
 
-1. Archive Day 97 execution notes under `progress/daily/day-097.md`.
-2. Prepare for Day 98: Weekly Review & Rest (Week 14 Reflection Report).
+1. Archive Day 99 execution notes under `progress/daily/day-099.md`.
+2. Prepare for Day 100: Product Image Preprocessing, Normalization & Training-Only Augmentation.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -106,7 +106,9 @@
 | 94 | Spatial Pooling Layers (`nn.MaxPool2d`, `nn.AvgPool2d`, `nn.AdaptiveAvgPool2d`) | Completed | [Day 94 Progress Log](../progress/daily/day-094.md) | 
 | 95 | Modular CNN Architecture (`SimpleCNN`), Channel Scaling & Logits Classifier Head | Completed | [Day 95 Progress Log](../progress/daily/day-095.md) | 
 | 96 | Multi-Class CNN Image Classifier, `nn.CrossEntropyLoss` & Accuracy Metrics | Completed | [Day 96 Progress Log](../progress/daily/day-096.md) | 
-| 97 | Improved CNN (`BatchNorm2d`, Global Average Pooling), Augmentation & LR Scheduling | Completed | [Day 97 Progress Log](../progress/daily/day-097.md) |
+| 97 | Improved CNN (`BatchNorm2d`, Global Average Pooling), Augmentation & LR Scheduling | Completed | [Day 97 Progress Log](../progress/daily/day-097.md) | 
+| 98 | Rest & Reflection | Completed | [Week 14 Report](../progress/weekly-reviews/week-14.md) | 
+| 99 | Product Image Classification Dataset Pipeline, Deterministic Label Mapping & Split Audit | Completed | [Day 99 Progress Log](../progress/daily/day-099.md) |
 
 ## Milestones
 
