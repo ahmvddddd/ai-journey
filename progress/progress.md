@@ -2,17 +2,17 @@
 
 ## Current Status
 
-* **Current Day:** Day 96 completed; Day 97 ready
+* **Current Day:** Day 97 completed; Day 98 ready
 * **Current Phase:** Phase 02 — Deep Learning
 * **Overall Status:** On Track
-* **Primary Focus:** End-to-End CNN Image Classification, `nn.CrossEntropyLoss` & Classification Metrics
+* **Primary Focus:** Controlled CNN Improvements (`BatchNorm2d`, `AdaptiveAvgPool2d`), Training-Only Augmentation & LR Scheduling
 * **Weekly Target:** 17 focused hours
 * **Current Repository:** `ai-journey`
 
 ## Current Priorities
 
-1. Archive Day 96 execution notes under `progress/daily/day-096.md`.
-2. Prepare for Day 97: Data Augmentation, Regularization & Generalization in CNNs.
+1. Archive Day 97 execution notes under `progress/daily/day-097.md`.
+2. Prepare for Day 98: Weekly Review & Rest (Week 14 Reflection Report).
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -105,7 +105,8 @@
 | 93 | 2D Convolution (`nn.Conv2d`), Kernels, Stride & Padding Mechanics | Completed | [Day 93 Progress Log](../progress/daily/day-093.md) |
 | 94 | Spatial Pooling Layers (`nn.MaxPool2d`, `nn.AvgPool2d`, `nn.AdaptiveAvgPool2d`) | Completed | [Day 94 Progress Log](../progress/daily/day-094.md) | 
 | 95 | Modular CNN Architecture (`SimpleCNN`), Channel Scaling & Logits Classifier Head | Completed | [Day 95 Progress Log](../progress/daily/day-095.md) | 
-| 96 | Multi-Class CNN Image Classifier, `nn.CrossEntropyLoss` & Accuracy Metrics | Completed | [Day 96 Progress Log](../progress/daily/day-096.md) |
+| 96 | Multi-Class CNN Image Classifier, `nn.CrossEntropyLoss` & Accuracy Metrics | Completed | [Day 96 Progress Log](../progress/daily/day-096.md) | 
+| 97 | Improved CNN (`BatchNorm2d`, Global Average Pooling), Augmentation & LR Scheduling | Completed | [Day 97 Progress Log](../progress/daily/day-097.md) |
 
 ## Milestones
 
