@@ -2,17 +2,17 @@
 
 ## Current Status
 
-* **Current Day:** Day 99 completed; Day 100 read
+* **Current Day:** Day 100 completed; Day 101 ready
 * **Current Phase:** Phase 02 — Deep Learning
 * **Overall Status:** On Track
-* **Primary Focus:** AI Product Image Classifier Capstone — Dataset Pipeline, Preprocessing & Transfer Learning
+* **Primary Focus:** AI Product Image Classifier Capstone — Preprocessing, Transfer Learning & Model Evaluation
 * **Weekly Target:** 17 focused hours
 * **Current Repository:** `ai-journey`
 
 ## Current Priorities
 
-1. Archive Day 99 execution notes under `progress/daily/day-099.md`.
-2. Prepare for Day 100: Product Image Preprocessing, Normalization & Training-Only Augmentation.
+1. Archive Day 100 execution notes under `progress/daily/day-100.md`.
+2. Prepare for Day 101: Product Image Classifier Model Architecture & Training Pipeline.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -108,7 +108,8 @@
 | 96 | Multi-Class CNN Image Classifier, `nn.CrossEntropyLoss` & Accuracy Metrics | Completed | [Day 96 Progress Log](../progress/daily/day-096.md) | 
 | 97 | Improved CNN (`BatchNorm2d`, Global Average Pooling), Augmentation & LR Scheduling | Completed | [Day 97 Progress Log](../progress/daily/day-097.md) | 
 | 98 | Rest & Reflection | Completed | [Week 14 Report](../progress/weekly-reviews/week-14.md) | 
-| 99 | Product Image Classification Dataset Pipeline, Deterministic Label Mapping & Split Audit | Completed | [Day 99 Progress Log](../progress/daily/day-099.md) |
+| 99 | Product Image Classification Dataset Pipeline, Deterministic Label Mapping & Split Audit | Completed | [Day 99 Progress Log](../progress/daily/day-099.md) | 
+| 100 | Product Image Preprocessing, Channel Normalization & Training-Only Augmentation | Completed | [Day 100 Progress Log](../progress/daily/day-100.md) |
 
 ## Milestones
 
