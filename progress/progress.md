@@ -3,16 +3,16 @@
 ## Current Status
 
 * **Current Day:** Day 104 completed; Day 105 ready
-* **Current Phase:** Phase 02 — Deep Learning
+* **Current Phase:** Phase 03 — LLM Engineering
 * **Overall Status:** On Track
-* **Primary Focus:** PyTorch Milestone Assessment & End-to-End Deep Learning Synthesis
+* **Primary Focus:** Tokenization, Vector Representations, Semantic Retrieval & RAG Systems
 * **Weekly Target:** 17 focused hours
 * **Current Repository:** `ai-journey`
 
 ## Current Priorities
 
-1. Archive Day 104 execution notes under `progress/daily/day-104.md`.
-2. Prepare for Day 105: Phase 2 PyTorch Milestone Assessment.
+1. Archive Day 106 execution notes under `progress/daily/day-106.md`.
+2. Prepare for Day 107: Token Embeddings & Vector Representations.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -113,14 +113,16 @@
 | 101 | Product Image Classifier CNN Architecture (`ProductClassifierCNN`) & Top-K Inference | Completed | [Day 101 Progress Log](../progress/daily/day-101.md) |
 | 102 | Product Image Classifier Training Loop, LR Scheduling & Self-Contained Checkpointing | Completed | [Day 102 Progress Log](../progress/daily/day-102.md) | 
 | 103 | Product Image Classifier Evaluation, Confusion Matrix & Per-Class Diagnostics | Completed | [Day 103 Progress Log](../progress/daily/day-103.md) | 
-| 104 | Product Image Classifier Inference Service & API Prototype (`/health`, `/predict`) | Completed | [Day 104 Progress Log](../progress/daily/day-104.md) |
+| 104 | Product Image Classifier Inference Service & API Prototype (`/health`, `/predict`) | Completed | [Day 104 Progress Log](../progress/daily/day-104.md) | 
+| 105 | Phase 3 End-to-End Verification & PyTorch Milestone Assessment | Completed | [Week 15 Report](../progress/weekly-reviews/week-15.md) | 
+| 106 | Subword Tokenization, Byte-Pair Encoding (`ToyBPETokenizer`) & Token Metrics | Completed | [Day 106 Progress Log](../progress/daily/day-106.md) | 
 
 ## Milestones
 
 * [x] Day 7 — Baseline assessment
 * [x] Day 35 — Python/Data assessment
 * [x] Day 70 — Machine Learning assessment
-* [ ] Day 105 — PyTorch assessment
+* [x] Day 105 — PyTorch assessment
 * [ ] Day 147 — RAG assessment
 * [ ] Day 182 — AI Engineering assessment
 * [ ] Day 217 — MLOps assessment
