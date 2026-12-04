@@ -2,17 +2,17 @@
 
 ## Current Status
 
-* **Current Day:** Day 104 completed; Day 105 ready
+* **Current Day:** Day 107 completed; Day 108 ready
 * **Current Phase:** Phase 03 — LLM Engineering
 * **Overall Status:** On Track
-* **Primary Focus:** Tokenization, Vector Representations, Semantic Retrieval & RAG Systems
+* **Primary Focus:** Context windows.
 * **Weekly Target:** 17 focused hours
 * **Current Repository:** `ai-journey`
 
 ## Current Priorities
 
-1. Archive Day 106 execution notes under `progress/daily/day-106.md`.
-2. Prepare for Day 107: Token Embeddings & Vector Representations.
+1. Archive Day 107 execution notes under `progress/daily/day-107.md`.
+2. Prepare for Day 108: Context windows.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -116,6 +116,7 @@
 | 104 | Product Image Classifier Inference Service & API Prototype (`/health`, `/predict`) | Completed | [Day 104 Progress Log](../progress/daily/day-104.md) | 
 | 105 | Phase 3 End-to-End Verification & PyTorch Milestone Assessment | Completed | [Week 15 Report](../progress/weekly-reviews/week-15.md) | 
 | 106 | Subword Tokenization, Byte-Pair Encoding (`ToyBPETokenizer`) & Token Metrics | Completed | [Day 106 Progress Log](../progress/daily/day-106.md) | 
+| 107 | Dense Token Embeddings (`nn.Embedding`), Cosine Similarity & Masked Mean Pooling | Completed | [Day 107 Progress Log](../progress/daily/day-107.md) | 
 
 ## Milestones
 
