@@ -2,17 +2,17 @@
 
 ## Current Status
 
-* **Current Day:** Day 109 completed; Day 110 ready
+* **Current Day:** Day 110 completed; Day 111 ready
 * **Current Phase:** Phase 03 — LLM Engineering
 * **Overall Status:** On Track
-* **Primary Focus:** Tokenization, Vector Representations, Transformers, Context Budgeting & RAG Systems
+* **Primary Focus:** Tokenization, Vector Representations, Transformers, Attention Mechanics & RAG Systems
 * **Weekly Target:** 17 focused hours
 * **Current Repository:** `ai-journey`
 
 ## Current Priorities
 
-1. Archive Day 109 execution notes under `progress/daily/day-109.md`.
-2. Prepare for Day 110: Attention.
+1. Archive Day 110 execution notes under `progress/daily/day-110.md`.
+2. Prepare for Day 111: Inference.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -117,7 +117,8 @@
 | 105 | Phase 3 End-to-End Verification & PyTorch Milestone Assessment | Completed | [Week 15 Report](../progress/weekly-reviews/week-15.md) | 
 | 106 | Subword Tokenization, Byte-Pair Encoding (`ToyBPETokenizer`) & Token Metrics | Completed | [Day 106 Progress Log](../progress/daily/day-106.md) | 
 | 107 | Dense Token Embeddings (`nn.Embedding`), Cosine Similarity & Masked Mean Pooling | Completed | [Day 107 Progress Log](../progress/daily/day-107.md) | 
-| 108 | Context Window Token Accounting, Output Headroom & Priority-Based Budgeting | Completed | [Day 108 Progress Log](../progress/daily/day-108.md) | Completed | [Day 109 Progress Log](../progress/daily/day-109.md) |  
+| 108 | Context Window Token Accounting, Output Headroom & Priority-Based Budgeting | Completed | [Day 108 Progress Log](../progress/daily/day-108.md) | Completed | [Day 109 Progress Log](../progress/daily/day-109.md) | 
+| 110 | Scaled Dot-Product Attention, Causal Masking & Multi-Head Attention Inspection | Completed | [Day 110 Progress Log](../progress/daily/day-110.md) |   
 
 ## Milestones
 
