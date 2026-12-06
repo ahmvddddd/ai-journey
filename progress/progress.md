@@ -2,17 +2,17 @@
 
 ## Current Status
 
-* **Current Day:** Day 110 completed; Day 111 ready
+* **Current Day:** Day 111 completed; Day 112 ready
 * **Current Phase:** Phase 03 — LLM Engineering
 * **Overall Status:** On Track
-* **Primary Focus:** Tokenization, Vector Representations, Transformers, Attention Mechanics & RAG Systems
+* **Primary Focus:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference & RAG Systems
 * **Weekly Target:** 17 focused hours
 * **Current Repository:** `ai-journey`
 
 ## Current Priorities
 
-1. Archive Day 110 execution notes under `progress/daily/day-110.md`.
-2. Prepare for Day 111: Inference.
+1. Archive Day 111 execution notes under `progress/daily/day-111.md`.
+2. Prepare for Day 112: Week 16 Reflection & LLM Foundations Synthesis.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -118,7 +118,8 @@
 | 106 | Subword Tokenization, Byte-Pair Encoding (`ToyBPETokenizer`) & Token Metrics | Completed | [Day 106 Progress Log](../progress/daily/day-106.md) | 
 | 107 | Dense Token Embeddings (`nn.Embedding`), Cosine Similarity & Masked Mean Pooling | Completed | [Day 107 Progress Log](../progress/daily/day-107.md) | 
 | 108 | Context Window Token Accounting, Output Headroom & Priority-Based Budgeting | Completed | [Day 108 Progress Log](../progress/daily/day-108.md) | Completed | [Day 109 Progress Log](../progress/daily/day-109.md) | 
-| 110 | Scaled Dot-Product Attention, Causal Masking & Multi-Head Attention Inspection | Completed | [Day 110 Progress Log](../progress/daily/day-110.md) |   
+| 110 | Scaled Dot-Product Attention, Causal Masking & Multi-Head Attention Inspection | Completed | [Day 110 Progress Log](../progress/daily/day-110.md) | 
+| 111 | Autoregressive LLM Inference, Sampling Controls (`top_k`, `top_p`, `temperature`) & KV Caching | Completed | [Day 111 Progress Log](../progress/daily/day-111.md) |   
 
 ## Milestones
 
