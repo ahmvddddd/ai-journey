@@ -2,17 +2,17 @@
 
 ## Current Status
 
-* **Current Day:** Day 114 completed; Day 115 ready
+* **Current Day:** Day 115 completed; Day 116 ready
 * **Current Phase:** Phase 03 — LLM Engineering
 * **Overall Status:** On Track
-* **Primary Focus:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering & RAG Systems
+* **Primary Focus:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs & RAG Systems
 * **Weekly Target:** 17 focused hours
 * **Current Repository:** `ai-journey`
 
 ## Current Priorities
 
-1. Archive Day 114 execution notes under `progress/daily/day-114.md`.
-2. Prepare for Day 115: Structured Outputs & Schema Validation.
+1. Archive Day 115 execution notes under `progress/daily/day-115.md`.
+2. Prepare for Day 116: Streaming.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -122,7 +122,8 @@
 | 111 | Autoregressive LLM Inference, Sampling Controls (`top_k`, `top_p`, `temperature`) & KV Caching | Completed | [Day 111 Progress Log](../progress/daily/day-111.md) | 
 | 112 | Rest & Reflection | Completed | [Week 16 Report](../progress/weekly-reviews/week-16.md) | 
 | 113 | LLM HTTP API Client (`LLMAPIClient`), Timeouts, Normalized Contracts & Dry-Run Fallback | Completed | [Day 113 Progress Log](../progress/daily/day-113.md) | 
-| 114 | System/User Prompt Engineering, Versioned Templates (`PromptTemplate`) & Input Delimiters | Completed | [Day 114 Progress Log](../progress/daily/day-114.md) |    
+| 114 | System/User Prompt Engineering, Versioned Templates (`PromptTemplate`) & Input Delimiters | Completed | [Day 114 Progress Log](../progress/daily/day-114.md) | 
+| 115 | Structured Output Extraction (`extract_json_object`), Schema Validation & HITL Review Gating | Completed | [Day 115 Progress Log](../progress/daily/day-115.md) |    
 
 ## Milestones
 
