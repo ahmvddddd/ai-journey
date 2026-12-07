@@ -2,17 +2,17 @@
 
 ## Current Status
 
-* **Current Day:** Day 111 completed; Day 112 ready
+* **Current Day:** Day 113 completed; Day 114 ready
 * **Current Phase:** Phase 03 — LLM Engineering
 * **Overall Status:** On Track
-* **Primary Focus:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference & RAG Systems
+* **Primary Focus:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration & RAG Systems
 * **Weekly Target:** 17 focused hours
 * **Current Repository:** `ai-journey`
 
 ## Current Priorities
 
-1. Archive Day 111 execution notes under `progress/daily/day-111.md`.
-2. Prepare for Day 112: Week 16 Reflection & LLM Foundations Synthesis.
+1. Archive Day 113 execution notes under `progress/daily/day-113.md`.
+2. Prepare for Day 114: Prompt Engineering & Structured Outputs.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -119,7 +119,9 @@
 | 107 | Dense Token Embeddings (`nn.Embedding`), Cosine Similarity & Masked Mean Pooling | Completed | [Day 107 Progress Log](../progress/daily/day-107.md) | 
 | 108 | Context Window Token Accounting, Output Headroom & Priority-Based Budgeting | Completed | [Day 108 Progress Log](../progress/daily/day-108.md) | Completed | [Day 109 Progress Log](../progress/daily/day-109.md) | 
 | 110 | Scaled Dot-Product Attention, Causal Masking & Multi-Head Attention Inspection | Completed | [Day 110 Progress Log](../progress/daily/day-110.md) | 
-| 111 | Autoregressive LLM Inference, Sampling Controls (`top_k`, `top_p`, `temperature`) & KV Caching | Completed | [Day 111 Progress Log](../progress/daily/day-111.md) |   
+| 111 | Autoregressive LLM Inference, Sampling Controls (`top_k`, `top_p`, `temperature`) & KV Caching | Completed | [Day 111 Progress Log](../progress/daily/day-111.md) | 
+| 112 | Rest & Reflection | Completed | [Week 16 Report](../progress/weekly-reviews/week-16.md) | 
+| 113 | LLM HTTP API Client (`LLMAPIClient`), Timeouts, Normalized Contracts & Dry-Run Fallback | Completed | [Day 113 Progress Log](../progress/daily/day-113.md) |    
 
 ## Milestones
 
