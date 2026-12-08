@@ -2,17 +2,17 @@
 
 ## Current Status
 
-* **Current Day:** Day 116 completed; Day 117 ready
+* **Current Day:** Day 117 completed; Day 118 ready
 * **Current Phase:** Phase 03 — LLM Engineering
 * **Overall Status:** On Track
-* **Primary Focus:** okenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming & RAG Systems
+* **Primary Focus:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming, Tool Calling & RAG Systems
 * **Weekly Target:** 17 focused hours
 * **Current Repository:** `ai-journey`
 
 ## Current Priorities
 
-1. Archive Day 116 execution notes under `progress/daily/day-116.md`.
-2. Prepare for Day 117: Tool Calling & Function Execution.
+1. Archive Day 117 execution notes under `progress/daily/day-117.md`.
+2. Prepare for Day 118: Retries, Fallbacks & Error Handling.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -124,7 +124,8 @@
 | 113 | LLM HTTP API Client (`LLMAPIClient`), Timeouts, Normalized Contracts & Dry-Run Fallback | Completed | [Day 113 Progress Log](../progress/daily/day-113.md) | 
 | 114 | System/User Prompt Engineering, Versioned Templates (`PromptTemplate`) & Input Delimiters | Completed | [Day 114 Progress Log](../progress/daily/day-114.md) | 
 | 115 | Structured Output Extraction (`extract_json_object`), Schema Validation & HITL Review Gating | Completed | [Day 115 Progress Log](../progress/daily/day-115.md) |
-| 116 | Incremental LLM Streaming (`StreamingLLMClient`), SSE Parsing (`parse_sse_data_line`) & TTFT Telemetry | Completed | [Day 116 Progress Log](../progress/daily/day-116.md) |    
+| 116 | Incremental LLM Streaming (`StreamingLLMClient`), SSE Parsing (`parse_sse_data_line`) & TTFT Telemetry | Completed | [Day 116 Progress Log](../progress/daily/day-116.md) | 
+| 117 | Tool / Function Calling (`ToolRegistry`), Schema Argument Validation & Bounded Execution Loop | Completed | [Day 117 Progress Log](../progress/daily/day-117.md) |     
 
 ## Milestones
 
