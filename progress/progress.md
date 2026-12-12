@@ -2,7 +2,7 @@
 
 ## Current Status
 
-* **Current Day:** Day 123 completed; Day 124 ready
+* **Current Day:** Day 124 completed; Day 125 ready
 * **Current Phase:** Phase 03 — LLM Engineering
 * **Overall Status:** On Track
 * **Primary Focus:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming, Tool Calling, Retries & RAG Systems
@@ -11,8 +11,8 @@
 
 ## Current Priorities
 
-1. Archive Day 123 execution notes under `progress/daily/day-123.md`.
-2. Prepare for Day 124: Document Chunking Strategies.
+1. Archive Day 124 execution notes under `progress/daily/day-124.md`.
+2. Prepare for Day 125: Hybrid Search.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -131,7 +131,8 @@
 | 120 | Embeddings & Semantic Representations (`ConceptSpaceEncoder`), Norms & Pairwise Geometry | Completed | [Day 120 Progress Log](../progress/daily/day-120.md) | 
 | 121 | Vector Similarity Metrics (`dot_product`, `cosine_sim`, `euclidean_distance`) & Unit-Norm Equivalence | Completed | [Day 121 Progress Log](../progress/daily/day-121.md) | 
 | 122 | Cosine Similarity (`safe_cosine_similarity`, `batch_cosine_similarities`) & Numerical Safeguards | Completed | [Day 122 Progress Log](../progress/daily/day-122.md) | 
-| 123 | Embedding Integration (`EmbeddingGenerator`), Batch Provenance (`EmbeddingBatchResult`) & Retry Integration | Completed | [Day 123 Progress Log](../progress/daily/day-123.md) |      
+| 123 | Embedding Integration (`EmbeddingGenerator`), Batch Provenance (`EmbeddingBatchResult`) & Retry Integration | Completed | [Day 123 Progress Log](../progress/daily/day-123.md) | 
+| 124 | Semantic Search (`SemanticIndex`), Canonical Record Formatting & Metadata Pre-Filtering | Completed | [Day 124 Progress Log](../progress/daily/day-124.md) |      
 
 ## Milestones
 

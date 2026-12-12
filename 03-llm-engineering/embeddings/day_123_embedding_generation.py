@@ -3,9 +3,40 @@ import json
 import time
 from typing import Any
 from urllib import error, request
+import importlib.util
+from pathlib import Path
+import sys
+from types import ModuleType
 
-from ../../03-llm-engineering/embeddings/day_113_api_calls import LLMAPIError, LLMConfig
-from ../../03-llm-engineering/embeddings/day_118_retries import RetryPolicy, call_with_retry
+
+def load_module_from_path(module_name: str, file_path: Path) -> ModuleType:
+    resolved_path = file_path.resolve()
+    spec = importlib.util.spec_from_file_location(module_name, resolved_path)
+    if spec is None or spec.loader is None:
+        raise ImportError(f"Could not load module '{module_name}' from {resolved_path}")
+
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[module_name] = module
+    spec.loader.exec_module(module)
+    return module
+
+
+HERE = Path(__file__).resolve().parent
+EMBEDDINGS_DIR = (HERE / "../../03-llm-engineering/embeddings").resolve()
+
+day_113_api_calls = load_module_from_path(
+    "day_113_api_calls",
+    EMBEDDINGS_DIR / "day_113_api_calls.py",
+)
+day_118_retries = load_module_from_path(
+    "day_118_retries",
+    EMBEDDINGS_DIR / "day_118_retries.py",
+)
+
+LLMAPIError = day_113_api_calls.LLMAPIError
+LLMConfig = day_113_api_calls.LLMConfig
+RetryPolicy = day_118_retries.RetryPolicy
+call_with_retry = day_118_retries.call_with_retry
 from day_120_what_embeddings_represent import ConceptSpaceEncoder, l2_norm, normalize_l2
 
 
