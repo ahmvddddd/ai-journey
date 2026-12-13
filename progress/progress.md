@@ -2,7 +2,7 @@
 
 ## Current Status
 
-* **Current Day:** Day 125 completed; Day 126 ready
+* **Current Day:** Day 127 completed; Day 128 ready
 * **Current Phase:** Phase 03 — LLM Engineering
 * **Overall Status:** On Track
 * **Primary Focus:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming, Tool Calling, Retries & RAG Systems
@@ -11,8 +11,8 @@
 
 ## Current Priorities
 
-1. Archive Day 125 execution notes under `progress/daily/day-125.md`.
-2. Prepare for Day 126: Week 18 Reflection & Embeddings / Semantic Search Synthesis.
+1. Archive Day 127 execution notes under `progress/daily/day-127.md`.
+2. Prepare for Day 128: pgvector Ingestion & Idempotent Upserts.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -133,7 +133,9 @@
 | 122 | Cosine Similarity (`safe_cosine_similarity`, `batch_cosine_similarities`) & Numerical Safeguards | Completed | [Day 122 Progress Log](../progress/daily/day-122.md) | 
 | 123 | Embedding Integration (`EmbeddingGenerator`), Batch Provenance (`EmbeddingBatchResult`) & Retry Integration | Completed | [Day 123 Progress Log](../progress/daily/day-123.md) | 
 | 124 | Semantic Search (`SemanticIndex`), Canonical Record Formatting & Metadata Pre-Filtering | Completed | [Day 124 Progress Log](../progress/daily/day-124.md) | 
-| 125 | Hybrid Search Engine (`HybridSearchEngine`), Lexical Overlap Boosting & JSON Index Persistence | Completed | [Day 125 Progress Log](../progress/daily/day-125.md) |      
+| 125 | Hybrid Search Engine (`HybridSearchEngine`), Lexical Overlap Boosting & JSON Index Persistence | Completed | [Day 125 Progress Log](../progress/daily/day-125.md) | 
+| 126 | Rest & Reflection | Completed | [Week 18 Report](../progress/weekly-reviews/week-18.md) | 
+| 127 | pgvector Setup (`PostgresConfig`, `build_bootstrap_sql`, `check_pgvector_readiness`) & Relational Vector Schema | Completed | [Day 127 Progress Log](../progress/daily/day-127.md) |       
 
 ## Milestones
 
