@@ -2,7 +2,7 @@
 
 ## Current Status
 
-* **Current Day:** Day 129 completed; Day 130 ready
+* **Current Day:** Day 130 completed; Day 131 ready
 * **Current Phase:** Phase 03 — LLM Engineering
 * **Overall Status:** On Track
 * **Primary Focus:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming, Tool Calling, Retries & RAG Systems
@@ -11,8 +11,8 @@
 
 ## Current Priorities
 
-1. Archive Day 129 execution notes under `progress/daily/day-129.md`.
-2. Prepare for Day 130: Metadata Filtering & Hybrid Queries in `pgvector`.
+1. Archive Day 130 execution notes under `progress/daily/day-130.md`.
+2. Prepare for Day 131: Vector Indexing (`HNSW` & `IVFFlat`) in `pgvector`.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -137,7 +137,8 @@
 | 126 | Rest & Reflection | Completed | [Week 18 Report](../progress/weekly-reviews/week-18.md) | 
 | 127 | pgvector Setup (`PostgresConfig`, `build_bootstrap_sql`, `check_pgvector_readiness`) & Relational Vector Schema | Completed | [Day 127 Progress Log](../progress/daily/day-127.md) | 
 | 128 | Storing Embeddings (`validate_vector`, `format_pgvector_literal`, `upsert_embeddings`) & Idempotent pgvector Upserts | Completed | [Day 128 Progress Log](../progress/daily/day-128.md) | 
-| 129 | Similarity Queries (`build_similarity_query`, `distance_to_similarity`, `query_similar_items`) & pgvector Operators | Completed | [Day 129 Progress Log](../progress/daily/day-129.md) |       
+| 129 | Similarity Queries (`build_similarity_query`, `distance_to_similarity`, `query_similar_items`) & pgvector Operators | Completed | [Day 129 Progress Log](../progress/daily/day-129.md) | 
+| 130 | Metadata Filtering (`MetadataFilter`, `compile_where_clauses`, `build_filtered_similarity_sql`) & CTE Over-Fetch | Completed | [Day 130 Progress Log](../progress/daily/day-130.md) |       
 
 ## Milestones
 
