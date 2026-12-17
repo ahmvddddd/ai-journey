@@ -2,16 +2,16 @@
 
 ## Current Status
 
-* **Current Day:** Day 132 completed; Day 133 ready
+* **Current Day:** Day 134 completed; Day 135 ready
 * **Current Phase:** Phase 03 — LLM Engineering
-* **Overall Status:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming, Tool Calling, Retries & RAG Systems
+* **Overall Status:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming, Tool Calling, Retries, Vector Databases & RAG Systems
 * **Weekly Target:** 17 focused hours
 * **Current Repository:** `ai-journey`
 
 ## Current Priorities
 
-1. Archive Day 132 execution notes under `progress/daily/day-132.md`.
-2. Prepare for Day 133: Week 19 Rest & Reflection / `pgvector` Consolidation.
+1. Archive Day 134 execution notes under `progress/daily/day-134.md`.
+2. Prepare for Day 135: Document Chunking Strategies for RAG pipelines.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -139,7 +139,9 @@
 | 129 | Similarity Queries (`build_similarity_query`, `distance_to_similarity`, `query_similar_items`) & pgvector Operators | Completed | [Day 129 Progress Log](../progress/daily/day-129.md) | 
 | 130 | Metadata Filtering (`MetadataFilter`, `compile_where_clauses`, `build_filtered_similarity_sql`) & CTE Over-Fetch | Completed | [Day 130 Progress Log](../progress/daily/day-130.md) | 
 | 131 | Vector Indexing (`HNSWConfig`, `IVFFlatConfig`, `build_vector_index_sql`, `build_session_tuning_sql`) & Operator Classes | Completed | [Day 131 Progress Log](../progress/daily/day-131.md) | 
-| 132 | Performance Testing (`BenchmarkReport`, `compute_percentile`, `compute_recall_at_k`, `run_latency_and_recall_benchmark`) | Completed | [Day 132 Progress Log](../progress/daily/day-132.md) |       
+| 132 | Performance Testing (`BenchmarkReport`, `compute_percentile`, `compute_recall_at_k`, `run_latency_and_recall_benchmark`) | Completed | [Day 132 Progress Log](../progress/daily/day-132.md) | 
+| 133 | Rest & Reflection | Completed | [Week 19 Report](../progress/weekly-reviews/week-19.md) | 
+| 134 | Document Ingestion (`DocumentIngestor`, `normalize_document_text`, `strip_html_boilerplate`, `compute_content_hash`) & Idempotent Deduplication | Completed | [Day 134 Progress Log](../progress/daily/day-134.md) |       
 
 ## Milestones
 
