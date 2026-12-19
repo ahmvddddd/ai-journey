@@ -2,7 +2,7 @@
 
 ## Current Status
 
-* **Current Day:** Day 137 completed; Day 138 ready
+* **Current Day:** Day 138 completed; Day 139 ready
 * **Current Phase:** Phase 03 — LLM Engineering
 * **Overall Status:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming, Tool Calling, Retries, Vector Databases & RAG Systems
 * **Weekly Target:** 17 focused hours
@@ -10,8 +10,8 @@
 
 ## Current Priorities
 
-1. Archive Day 137 execution notes under `progress/daily/day-137.md`.
-2. Prepare for Day 138: RAG Context Assembly & Prompt Construction.
+1. Archive Day 138 execution notes under `progress/daily/day-138.md`.
+2. Prepare for Day 139: RAG Grounded Generation & Citation Verification.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -144,7 +144,8 @@
 | 134 | Document Ingestion (`DocumentIngestor`, `normalize_document_text`, `strip_html_boilerplate`, `compute_content_hash`) & Idempotent Deduplication | Completed | [Day 134 Progress Log](../progress/daily/day-134.md) | 
 | 135 | Document Chunking (`DocumentChunker`, `ChunkConfig`, `TextChunk`, `build_chunk_id`) & Structure-Aware Overlap | Completed | [Day 135 Progress Log](../progress/daily/day-135.md) | 
 | 136 | Chunk Embedding (`ChunkEmbedder`, `EmbeddedChunk`, `build_chunk_embedding_text`, `ChunkVectorStore`) & Provenance Readiness | Completed | [Day 136 Progress Log](../progress/daily/day-136.md) | 
-| 137 | Retrieval (`RAGRetriever`, `RetrievalQuery`, `RetrievedChunk`, `_matches_chunk_filters`) & Per-Document Diversity | Completed | [Day 137 Progress Log](../progress/daily/day-137.md) |       
+| 137 | Retrieval (`RAGRetriever`, `RetrievalQuery`, `RetrievedChunk`, `_matches_chunk_filters`) & Per-Document Diversity | Completed | [Day 137 Progress Log](../progress/daily/day-137.md) | 
+| 138 | Context Construction (`ContextBuilder`, `ContextBudget`, `SourceCitation`, `detect_prompt_injection`) & Deduplication | Completed | [Day 138 Progress Log](../progress/daily/day-138.md) |       
 
 ## Milestones
 
