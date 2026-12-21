@@ -2,7 +2,7 @@
 
 ## Current Status
 
-* **Current Day:** Day 141 completed; Day 142 ready
+* **Current Day:** Day 142 completed; Day 143 ready
 * **Current Phase:** Phase 03 — LLM Engineering
 * **Overall Status:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming, Tool Calling, Retries, Vector Databases & RAG Systems
 * **Weekly Target:** 17 focused hours
@@ -10,8 +10,8 @@
 
 ## Current Priorities
 
-1. Archive Day 141 execution notes under `progress/daily/day-141.md`.
-2. Prepare for Day 142: Document Upload.
+1. Archive Day 142 execution notes under `progress/daily/day-142.md`.
+2. Prepare for Day 143: Document text extraction wired to async ingestion jobs.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -148,7 +148,8 @@
 | 138 | Context Construction (`ContextBuilder`, `ContextBudget`, `SourceCitation`, `detect_prompt_injection`) & Deduplication | Completed | [Day 138 Progress Log](../progress/daily/day-138.md) | 
 | 139 | Answer Generation (`AnswerGenerator`, `GeneratedAnswer`, `verify_citations`, `RAGPipeline`) & Abstention | Completed | [Day 139 Progress Log](../progress/daily/day-139.md) | 
 | 140 | Rest & Reflection | Completed | [Week 20 Report](../progress/weekly-reviews/week-20.md) | 
-| 141 | Enterprise RAG Architecture, Next.js BFF/FastAPI Contracts, SSE Protocol & Day 147 Eval Blueprint | Completed | [Day 141 Progress Log](../progress/daily/day-141.md) |       
+| 141 | Enterprise RAG Architecture, Next.js BFF/FastAPI Contracts, SSE Protocol & Day 147 Eval Blueprint | Completed | [Day 141 Progress Log](../progress/daily/day-141.md) | 
+| 142 | Document Upload (`POST /v1/documents/upload`, Next.js BFF Route, SHA-256 Dedup & Async Job Registry) | Completed | [Day 142 Progress Log](../progress/daily/day-142.md) |       
 
 ## Milestones
 
