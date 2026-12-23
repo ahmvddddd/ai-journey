@@ -2,7 +2,7 @@
 
 ## Current Status
 
-* **Current Day:** Day 146 completed; Day 147 ready
+* **Current Day:** Day 147 completed; Day 148 ready
 * **Current Phase:** Phase 03 — LLM Engineering
 * **Overall Status:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming, Tool Calling, Retries, Vector Databases & RAG Systems
 * **Weekly Target:** 17 focused hours
@@ -10,8 +10,8 @@
 
 ## Current Priorities
 
-1. Archive Day 146 execution notes under `progress/daily/day-146.md`.
-2. Prepare for Day 147: Run the RAG milestone evaluation harness across the 20-document corpus.
+1. Archive Day 147 execution notes under `progress/daily/day-147.md`.
+2. Prepare for Day 148: Begin next module following completion of the Day 147 RAG milestone assessment.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -153,7 +153,8 @@
 | 143 | Document Extraction (`extract_document`, `chunk_extracted_document`, Section/Page Provenance & Tenant-Scoped Chunking) | Completed | [Day 143 Progress Log](../progress/daily/day-143.md) | 
 | 144 | Embeddings (`RagEmbeddingIndexer`, `rag_chunks` HNSW Schema, Transactional Upsert & Stale-Chunk Pruning) | Completed | [Day 144 Progress Log](../progress/daily/day-144.md) | 
 | 145 | Retrieval (`TenantHybridRetriever`, `TenantRetrievalRequest`, Scope Isolation & Diversity Capping) | Completed | [Day 145 Progress Log](../progress/daily/day-145.md) | 
-| 146 | Chat Interface (FastAPI SSE `/v1/chat/stream`, Next.js BFF Proxy & `ChatStreamPanel.tsx`) | Completed | [Day 146 Progress Log](../progress/daily/day-146.md) |       
+| 146 | Chat Interface (FastAPI SSE `/v1/chat/stream`, Next.js BFF Proxy & `ChatStreamPanel.tsx`) | Completed | [Day 146 Progress Log](../progress/daily/day-146.md) | 
+| 147 | Phase 4 Test (`eval/run_eval.py`, 20-Document Corpus, CI Gates & `phase4_report.json`) | Completed | [Day 147 Progress Log](../progress/daily/day-147.md) |       
 
 ## Milestones
 
