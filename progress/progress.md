@@ -2,7 +2,7 @@
 
 ## Current Status
 
-* **Current Day:** Day 144 completed; Day 145 ready
+* **Current Day:** Day 145 completed; Day 146 ready
 * **Current Phase:** Phase 03 — LLM Engineering
 * **Overall Status:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming, Tool Calling, Retries, Vector Databases & RAG Systems
 * **Weekly Target:** 17 focused hours
@@ -10,8 +10,8 @@
 
 ## Current Priorities
 
-1. Archive Day 144 execution notes under `progress/daily/day-144.md`.
-2. Prepare for Day 145: Hybrid retrieval and pre-filtered `pgvector` search over `rag_chunks`.
+1. Archive Day 145 execution notes under `progress/daily/day-145.md`.
+2. Prepare for Day 146: Wire `TenantHybridRetriever` into streaming answer generation and prep Day 147 evaluation harness.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -151,7 +151,8 @@
 | 141 | Enterprise RAG Architecture, Next.js BFF/FastAPI Contracts, SSE Protocol & Day 147 Eval Blueprint | Completed | [Day 141 Progress Log](../progress/daily/day-141.md) | 
 | 142 | Document Upload (`POST /v1/documents/upload`, Next.js BFF Route, SHA-256 Dedup & Async Job Registry) | Completed | [Day 142 Progress Log](../progress/daily/day-142.md) | 
 | 143 | Document Extraction (`extract_document`, `chunk_extracted_document`, Section/Page Provenance & Tenant-Scoped Chunking) | Completed | [Day 143 Progress Log](../progress/daily/day-143.md) | 
-| 144 | Embeddings (`RagEmbeddingIndexer`, `rag_chunks` HNSW Schema, Transactional Upsert & Stale-Chunk Pruning) | Completed | [Day 144 Progress Log](../progress/daily/day-144.md) |       
+| 144 | Embeddings (`RagEmbeddingIndexer`, `rag_chunks` HNSW Schema, Transactional Upsert & Stale-Chunk Pruning) | Completed | [Day 144 Progress Log](../progress/daily/day-144.md) | 
+| 145 | Retrieval (`TenantHybridRetriever`, `TenantRetrievalRequest`, Scope Isolation & Diversity Capping) | Completed | [Day 145 Progress Log](../progress/daily/day-145.md) |       
 
 ## Milestones
 
