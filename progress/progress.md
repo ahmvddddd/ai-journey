@@ -2,16 +2,16 @@
 
 ## Current Status
 
-* **Current Day:** Day 148 completed; Day 149 ready
+* **Current Day:** Day 149 completed; Day 150 ready
 * **Current Phase:** Phase 04 — AI Engineering
-* **Overall Status:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming, Tool Calling, Retries, Vector Databases, RAG Systems 
+* **Overall Status:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming, Tool Calling, Retries, Vector Databases, RAG Systems & AI Engineering
 * **Weekly Target:** 17 focused hours
 * **Current Repository:** `ai-journey`
 
 ## Current Priorities
 
-1. Archive Day 148 execution notes under `progress/daily/day-148.md`.
-2. Prepare for Day 149: Expand FastAPI backend patterns and AI Engineering service foundations.
+1. Archive Day 149 execution notes under `progress/daily/day-149.md`.
+2. Prepare for Day 150: Expand FastAPI backend patterns and AI Engineering service foundations.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -155,7 +155,8 @@
 | 145 | Retrieval (`TenantHybridRetriever`, `TenantRetrievalRequest`, Scope Isolation & Diversity Capping) | Completed | [Day 145 Progress Log](../progress/daily/day-145.md) | 
 | 146 | Chat Interface (FastAPI SSE `/v1/chat/stream`, Next.js BFF Proxy & `ChatStreamPanel.tsx`) | Completed | [Day 146 Progress Log](../progress/daily/day-146.md) | 
 | 147 | Phase 4 Test (`eval/run_eval.py`, 20-Document Corpus, CI Gates & `phase4_report.json`) | Completed | [Day 147 Progress Log](../progress/daily/day-147.md) | 
-| 148 | FastAPI Basics (`create_app`, `lifespan`, `ServiceContainer`, `/healthz` & `/readyz`, `x-request-id` Middleware) | Completed | [Day 148 Progress Log](../progress/daily/day-148.md) |       
+| 148 | FastAPI Basics (`create_app`, `lifespan`, `ServiceContainer`, `/healthz` & `/readyz`, `x-request-id` Middleware) | Completed | [Day 148 Progress Log](../progress/daily/day-148.md) | 
+| 149 | Request & Response Models (`ChatQueryRequest`, `ChatQueryResponse`, `DocumentJobResponse`, `extra="forbid"`, `next_cursor`) | Completed | [Day 149 Progress Log](../progress/daily/day-149.md) |       
 
 ## Milestones
 
@@ -163,7 +164,7 @@
 * [x] Day 35 — Python/Data assessment
 * [x] Day 70 — Machine Learning assessment
 * [x] Day 105 — PyTorch assessment
-* [ ] Day 147 — RAG assessment
+* [x] Day 147 — RAG assessment
 * [ ] Day 182 — AI Engineering assessment
 * [ ] Day 217 — MLOps assessment
 * [ ] Day 245 — Capstone assessment
