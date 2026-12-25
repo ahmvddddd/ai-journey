@@ -2,16 +2,15 @@
 
 ## Current Status
 
-* **Current Day:** Day 150 completed; Day 151 ready
+* **Current Day:** Day 151 completed; Day 152 ready
 * **Current Phase:** Phase 04 — AI Engineering
 * **Overall Status:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming, Tool Calling, Retries, Vector Databases, RAG Systems & AI Engineering
 * **Weekly Target:** 17 focused hours
 * **Current Repository:** `ai-journey`
 
 ## Current Priorities
-
-1. Archive Day 150 execution notes under `progress/daily/day-150.md`.
-2. Prepare for Day 151: Continue Phase 04 FastAPI backend patterns and AI Engineering service foundations.
+1. Archive Day 151 execution notes under `progress/daily/day-151.md`.
+2. Prepare for Day 152: Continue Phase 04 FastAPI backend patterns and AI Engineering service foundations.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -157,7 +156,8 @@
 | 147 | Phase 4 Test (`eval/run_eval.py`, 20-Document Corpus, CI Gates & `phase4_report.json`) | Completed | [Day 147 Progress Log](../progress/daily/day-147.md) | 
 | 148 | FastAPI Basics (`create_app`, `lifespan`, `ServiceContainer`, `/healthz` & `/readyz`, `x-request-id` Middleware) | Completed | [Day 148 Progress Log](../progress/daily/day-148.md) | 
 | 149 | Request & Response Models (`ChatQueryRequest`, `ChatQueryResponse`, `DocumentJobResponse`, `extra="forbid"`, `next_cursor`) | Completed | [Day 149 Progress Log](../progress/daily/day-149.md) | 
-| 150 | Pydantic v2 (`IngestionSource` Discriminated Union, `RetrievalPolicy` Validators, `SecretStr` & `format_validation_errors`) | Completed | [Day 150 Progress Log](../progress/daily/day-150.md) |       
+| 150 | Pydantic v2 (`IngestionSource` Discriminated Union, `RetrievalPolicy` Validators, `SecretStr` & `format_validation_errors`) | Completed | [Day 150 Progress Log](../progress/daily/day-150.md) | 
+| 151 | Authentication (`AuthContext`, `ROLE_MAX_SCOPES`, HMAC Bearer & BFF Signatures, `require_roles`, `resolve_effective_scopes`) | Completed | [Day 151 Progress Log](../progress/daily/day-151.md) |       
 
 ## Milestones
 
