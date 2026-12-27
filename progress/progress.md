@@ -2,15 +2,16 @@
 
 ## Current Status
 
-* **Current Day:** Day 152 completed; Day 153 ready
+* **Current Day:** Day 153 completed; Day 154 ready
 * **Current Phase:** Phase 04 — AI Engineering
 * **Overall Status:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming, Tool Calling, Retries, Vector Databases, RAG Systems & AI Engineering
 * **Weekly Target:** 17 focused hours
 * **Current Repository:** `ai-journey`
 
 ## Current Priorities
-1. Archive Day 152 execution notes under `progress/daily/day-152.md`.
-2. Prepare for Day 153: Continue Phase 04 FastAPI backend patterns and AI Engineering service foundations.
+
+1. Archive Day 153 execution notes under `progress/daily/day-153.md`.
+2. Prepare for Day 154: Continue Phase 04 FastAPI backend patterns and AI Engineering service foundations.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -158,7 +159,8 @@
 | 149 | Request & Response Models (`ChatQueryRequest`, `ChatQueryResponse`, `DocumentJobResponse`, `extra="forbid"`, `next_cursor`) | Completed | [Day 149 Progress Log](../progress/daily/day-149.md) | 
 | 150 | Pydantic v2 (`IngestionSource` Discriminated Union, `RetrievalPolicy` Validators, `SecretStr` & `format_validation_errors`) | Completed | [Day 150 Progress Log](../progress/daily/day-150.md) | 
 | 151 | Authentication (`AuthContext`, `ROLE_MAX_SCOPES`, HMAC Bearer & BFF Signatures, `require_roles`, `resolve_effective_scopes`) | Completed | [Day 151 Progress Log](../progress/daily/day-151.md) | 
-| 152 | Async Operations (`RetryPolicy`, `call_with_timeout_and_retry`, `BoundedAsyncPool`, `gather_with_partial_failures`) | Completed | [Day 152 Progress Log](../progress/daily/day-152.md) |       
+| 152 | Async Operations (`RetryPolicy`, `call_with_timeout_and_retry`, `BoundedAsyncPool`, `gather_with_partial_failures`) | Completed | [Day 152 Progress Log](../progress/daily/day-152.md) | 
+| 153 | Error Handling (`AppError`, `TenantScopeError`, `VectorDimensionError`, `UpstreamTimeoutError`, `format_sse_error`, `register_exception_handlers`) | Completed | [Day 153 Progress Log](../progress/daily/day-153.md) |       
 
 ## Milestones
 
