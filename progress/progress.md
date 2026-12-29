@@ -2,7 +2,7 @@
 
 ## Current Status
 
-* **Current Day:** Day 156 completed; Day 157 ready
+* **Current Day:** Day 157 completed; Day 158 ready
 * **Current Phase:** Phase 04 — AI Engineering
 * **Overall Status:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming, Tool Calling, Retries, Vector Databases, RAG Systems & AI Engineering
 * **Weekly Target:** 17 focused hours
@@ -10,8 +10,8 @@
 
 ## Current Priorities
 
-1. Archive Day 156 execution notes under `progress/daily/day-156.md`.
-2. Prepare for Day 157: Continue Phase 04 backend architecture and distributed worker/state patterns.
+1. Archive Day 157 execution notes under `progress/daily/day-157.md`.
+2. Prepare for Day 158: Wire hot query and embedding caches onto the Redis layer.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -163,7 +163,8 @@
 | 153 | Error Handling (`AppError`, `TenantScopeError`, `VectorDimensionError`, `UpstreamTimeoutError`, `format_sse_error`, `register_exception_handlers`) | Completed | [Day 153 Progress Log](../progress/daily/day-153.md) | 
 | 154 | Rest & Reflection | Completed | [Week 22 Report](../progress/weekly-reviews/week-22.md) | 
 | 155 | Async Architecture (`WorkloadClass`, `WorkloadBudget`, `DEFAULT_WORKLOAD_BUDGETS`, `AsyncWorkloadRouter`, `snapshot`) | Completed | [Day 155 Progress Log](../progress/daily/day-155.md) | 
-| 156 | Durable Job Queue (`JobState`, `QueueJob`, `DurableJobQueue`, Leases, Backoff, DLQ & Idempotency) | Completed | [Day 156 Progress Log](../progress/daily/day-156.md) |       
+| 156 | Durable Job Queue (`JobState`, `QueueJob`, `DurableJobQueue`, Leases, Backoff, DLQ & Idempotency) | Completed | [Day 156 Progress Log](../progress/daily/day-156.md) | 
+| 157 | Redis (`RedisConfig`, `build_redis_key`, `InMemoryRedisFallback`, `RedisCoordinator`, NX Locks & Circuit Breaker) | Completed | [Day 157 Progress Log](../progress/daily/day-157.md) |       
 
 ## Milestones
 
