@@ -2,15 +2,15 @@
 
 ## Current Status
 
-* **Current Day:** Day 160 completed; Day 161 ready
+* **Current Day:** Day 162 completed; Day 163 ready
 * **Current Phase:** Phase 04 — AI Engineering
 * **Overall Status:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming, Tool Calling, Retries, Vector Databases, RAG Systems & AI Engineering
 * **Current Repository:** `ai-journey`
 
 ## Current Priorities
 
-1. Archive Day 160 execution notes under `progress/daily/day-160.md`.
-2. Prepare for Day 161: Continue Phase 04 (AI Engineering) backend architecture patterns.
+1. Archive Day 162 execution notes under `progress/daily/day-162.md`.
+2. Prepare for Day 163: Function-calling loop integration using the typed `ToolRegistry`.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -166,7 +166,9 @@
 | 157 | Redis (`RedisConfig`, `build_redis_key`, `InMemoryRedisFallback`, `RedisCoordinator`, NX Locks & Circuit Breaker) | Completed | [Day 157 Progress Log](../progress/daily/day-157.md) | 
 | 158 | Caching (`CachePolicy`, `build_embedding_cache_key`, `build_retrieval_cache_key`, `build_answer_cache_key`, `RagCacheLayer`, Single-Flight & Epoch Invalidation) | Completed | [Day 158 Progress Log](../progress/daily/day-158.md) | 
 | 159 | Rate Limiting (`RateLimitPolicy`, `RateLimitDecision`, `RateLimitExceededError`, `TenantRateLimiter`, `enforce_rate_limit`, `apply_rate_headers`) | Completed | [Day 159 Progress Log](../progress/daily/day-159.md) | 
-| 160 | Failure Handling (`CircuitState`, `CircuitConfig`, `CircuitOpenError`, `CircuitBreaker`, `RequestDeadline`, `DegradedOutcome`, `call_with_breaker_and_fallback`) | Completed | [Day 160 Progress Log](../progress/daily/day-160.md) |        
+| 160 | Failure Handling (`CircuitState`, `CircuitConfig`, `CircuitOpenError`, `CircuitBreaker`, `RequestDeadline`, `DegradedOutcome`, `call_with_breaker_and_fallback`) | Completed | [Day 160 Progress Log](../progress/daily/day-160.md) | 
+| 161 | Rest & Reflection | Completed | [Week 23 Report](../progress/weekly-reviews/week-23.md) | 
+| 162 | Tools (`ToolSideEffect`, `ToolContext`, `ToolDefinition`, `ToolResultEnvelope`, `SearchKnowledgeArgs`, `GetDocumentStatusArgs`, `QueueReindexArgs`, `ToolRegistry`) | Completed | [Day 162 Progress Log](../progress/daily/day-162.md) |        
 
 ## Milestones
 
