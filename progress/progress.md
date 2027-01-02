@@ -2,15 +2,15 @@
 
 ## Current Status
 
-* **Current Day:** Day 164 completed; Day 165 ready
+* **Current Day:** Day 165 completed; Day 166 ready
 * **Current Phase:** Phase 04 — AI Engineering
 * **Overall Status:** Tokenization, Vector Representations, Transformers, Attention Mechanics, Inference, LLM API Integration, Prompt Engineering, Structured Outputs, Streaming, Tool Calling, Retries, Vector Databases, RAG Systems & AI Engineering
 * **Current Repository:** `ai-journey`
 
 ## Current Priorities
 
-1. Archive Day 164 execution notes under `progress/daily/day-164.md`.
-2. Prepare for Day 165: Continue Phase 04 (AI Engineering) agents track, building the bounded agent execution loop.
+1. Archive Day 165 execution notes under `progress/daily/day-165.md`.
+2. Prepare for Day 166: Continue Phase 04 (AI Engineering) agents track, adding permission guards and safety gates for mutating tool calls.
 3. Maintain clean daily progress logs under `progress/daily/`.
 
 ## Daily Progress
@@ -170,7 +170,8 @@
 | 161 | Rest & Reflection | Completed | [Week 23 Report](../progress/weekly-reviews/week-23.md) | 
 | 162 | Tools (`ToolSideEffect`, `ToolContext`, `ToolDefinition`, `ToolResultEnvelope`, `SearchKnowledgeArgs`, `GetDocumentStatusArgs`, `QueueReindexArgs`, `ToolRegistry`) | Completed | [Day 162 Progress Log](../progress/daily/day-162.md) | 
 | 163 | Function Calling (`ToolCallRequest`, `ToolCallExecution`, `parse_tool_arguments`, `FunctionCallDispatcher`, `format_assistant_tool_call_message`) | Completed | [Day 163 Progress Log](../progress/daily/day-163.md) | 
-| 164 | Structured Outputs (`GroundedCitation`, `GroundedAgentAnswer`, `StructuredParseOutcome`, `build_response_format_schema`, `verify_grounded_citations`, `generate_verified_structured_answer`) | Completed | [Day 164 Progress Log](../progress/daily/day-164.md) |         
+| 164 | Structured Outputs (`GroundedCitation`, `GroundedAgentAnswer`, `StructuredParseOutcome`, `build_response_format_schema`, `verify_grounded_citations`, `generate_verified_structured_answer`) | Completed | [Day 164 Progress Log](../progress/daily/day-164.md) | 
+| 165 | Agent Loop (`StopReason`, `AgentBudget`, `ModelTurnOutput`, `AgentRunResult`, `_call_signature`, `BoundedAgentLoop`) | Completed | [Day 165 Progress Log](../progress/daily/day-165.md)          
 
 ## Milestones
 
